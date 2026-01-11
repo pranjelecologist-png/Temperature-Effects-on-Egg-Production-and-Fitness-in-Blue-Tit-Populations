@@ -1,2 +1,2 @@
 # Temperature-Effects-on-Egg-Production-and-Fitness-in-Blue-Tit-Populations
-This repository explores how temperature and microenvironment influence egg production and mean fitness in Blue Tits, combining mixed effects modelling with multi generation simulations to assess potential reproductive responses to climate warming.
+This project investigates how increasing temperature and local bud phenology affect egg laying and fitness in Blue Tit populations. Using field data analysed with mixed effects models and extended through simulation, the study shows a strong positive relationship between temperature and egg production, with implications for population level responses to climate change.
